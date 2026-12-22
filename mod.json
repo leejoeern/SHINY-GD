@@ -1,0 +1,9 @@
+{
+  "geode": "5.8.2",
+  "gd": { "win": "2.2081" },
+  "id": "player.shiny-attempts",
+  "name": "Shiny Attempts",
+  "version": "v1.0.0",
+  "developer": "player",
+  "description": "Rare Shiny and Sparkling attempts."
+}
